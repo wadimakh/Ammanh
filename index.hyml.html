@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة آمنة | Aamnah Platform</title>
+    <style>
+        :root {
+            --main-color: #6C5CE7;
+            --secondary-color: #a29bfe;
+            --bg-color: #F9F9FF;
+            --text-color: #2D3436;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: var(--main-color);
+            color: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #6C5CE7, #a29bfe);
+            color: white;
+        }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 15px; }
+        .hero p { font-size: 1.2rem; max-width: 600px; margin: 0 auto 25px auto; }
+        .btn {
+            background-color: #00B894;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1rem;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 50px 5%;
+        }
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+        .card h3 { color: var(--main-color); }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #2D3436;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h2>منصة آمنة 🛡️</h2>
+        <nav>
+            <a href="#about">عن المنصة</a>
+            <a href="#services">خدماتنا</a>
+            <a href="#cyber-check">فحص الأمان</a>
+            <a href="#support">الدعم النفسي</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>مساحتكِ الرقمية الآمنة للتعلم والحماية</h1>
+        <p>مبادرة تكنولوجية تمكن الفتيات والنساء من الإبحار بآمان في العالم الرقمي وتوفر أدوات الحماية والدعم النفسي المباشر.</p>
+        <button class="btn" onclick="alert('أهلاً بكِ في اختبار السلامة الرقمية السريع!')">ابدئي اختبار الأمان الرقمي</button>
+    </section>
+
+    <section class="features" id="services">
+        <div class="card">
+            <h3>🔐 فحص السلامة السيبرانية</h3>
+            <p>أداة تفاعلية تقيم مستوى أمان حساباتكِ وتكشف الثغرات وتقدم نصائح حماية فورية.</p>
+        </div>
+        <div class="card">
+            <h3>💬 غرف الدعم النفسي (مجهولة)</h3>
+            <p>مساحات حوارية آمنة ومصممة بتقنيات تشفير عالية للتحدث مع أخصائيات نفسيات دون الكشف عن الهوية.</p>
+        </div>
+        <div class="card">
+            <h3>📚 الأكاديمية الرقمية</h3>
+            <p>دورات مصغرة في المهارات الرقمية المستقبليّة والأمن السيبراني لتمكين المرأة في سوق العمل.</p>
+        </div>
+        <div class="card">
+            <h3>🚨 البلاغ السريع والآمن</h3>
+            <p>مرشد تكنولوجي مخصص لخطوات التعامل القانوني والتقني السريع مع حالات الابتزاز الإلكتروني.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>مشروع مُقدم لجائزة الفتاة العربية في التكنولوجيا والابتكار 2026 &copy;</p>
+    </footer>
+
+</body>
+</html>
